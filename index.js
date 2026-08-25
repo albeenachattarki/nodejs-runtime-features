@@ -66,9 +66,7 @@ write.on("finish", () => {
 /*
 PART 3
 
-fs.readFile loads the whole file into memory at once, so a large file needs
-a lot of memory. A stream moves the file in small chunks, so it does not
-need to keep the whole file in memory and peak memory stays much lower.
+fs.readFile loads the entire file into memory at once, so a large file can use a lot of RAM. A stream moves the file in small chunks, so the whole file is never stored in memory and peak memory stays nearly flat.
 */
 //
 
